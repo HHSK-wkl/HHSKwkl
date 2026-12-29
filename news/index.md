@@ -1,6 +1,6 @@
 # Changelog
 
-## HHSKwkl (development version)
+## HHSKwkl (development version) (29-12-2026)
 
 - toevoeging van functie
   [`macev_groep()`](https://hhsk-wkl.github.io/HHSKwkl/reference/macev_groep.md)
