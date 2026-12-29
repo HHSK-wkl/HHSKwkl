@@ -29,10 +29,10 @@
 toetsing_gbm <- function(data, normen, factor_detectiegrens = 0.5){
   
   # Om wisselende grenzen te kunnen hanteren
+  # Soms is er van de methode lage grenzen geen detectiegrens beschikbaar - daarom laagste waarde als pseudo-detectiegrens
   detec_min <- 
     data %>% 
-    dplyr::filter(parnr > 999, parnr < 2000,
-                  detectiegrens == "<") %>% 
+    dplyr::filter(parnr > 999, parnr < 2000) %>% 
     dplyr::group_by(parnr, jaar) %>% 
     dplyr::summarise(detec_min = min(waarde, na.rm = TRUE))
     
