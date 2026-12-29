@@ -1,4 +1,4 @@
-# HHSKwkl (development version)
+# HHSKwkl (development version) (29-12-2026)
 
 - toevoeging van functie `macev_groep()` om de macrofaunagroep te bepalen.
 - aanpassing van functie `basiskaart()` ivm API-key voor Carto-kaartlagen.
