@@ -8,6 +8,9 @@
 - aanpassing van functie
   [`basiskaart()`](https://hhsk-wkl.github.io/HHSKwkl/reference/basiskaart.md)
   ivm API-key voor Carto-kaartlagen.
+- aanpassing van functie
+  [`toetsing_gbm()`](https://hhsk-wkl.github.io/HHSKwkl/reference/toetsing_gbm.md)
+  ivm wisselende detectiegrenzen.
 
 ## HHSKwkl 0.5.2
 
